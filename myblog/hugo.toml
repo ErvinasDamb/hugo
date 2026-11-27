@@ -1,0 +1,19 @@
+baseURL = 'https://ErvinasDamb.github.io/'
+locale = 'lt-LT'
+title = 'Ervinas Dambrauskas – Debesų kompiuterija'
+theme = 'PaperMod'
+
+[params]
+  ShowCodeCopyButtons = true
+
+[[menu.main]]
+  identifier = 'posts'
+  name = 'Įrašai'
+  url = '/posts/'
+  weight = 10
+
+[[menu.main]]
+  identifier = 'apie'
+  name = 'Apie mane'
+  url = '/apie/'
+  weight = 20
